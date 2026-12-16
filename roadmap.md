@@ -7,3 +7,4 @@
 - [x] Verify every route and control, compare against reference evidence, and commit.
 - [x] Add the supplied GitHub profile to the shared social links.
 - [x] Replace the neutral About illustration with the supplied profile photo.
+- [x] Add and verify the Netlify deployment configuration for direct page links.
