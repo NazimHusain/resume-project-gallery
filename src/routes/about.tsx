@@ -47,7 +47,7 @@ function About() {
               <p className="mt-3 text-xl"><strong>Job Title: </strong><span className="font-medium text-job">{experience.role}</span></p>
               <p className="my-3 text-lg font-bold">{experience.period}</p>
               {experience.projects.map((project) => (
-                <section key={project.id} id={project.id} className="mt-7 scroll-mt-24">
+                <section key={project.id} id={project.id} className="mt-7">
                   <h4 className="mb-3 font-rubik text-xl font-semibold text-purple-dark">{project.name}</h4>
                   <ul className="list-disc space-y-2 pl-6 font-montserrat leading-relaxed">
                     {project.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}

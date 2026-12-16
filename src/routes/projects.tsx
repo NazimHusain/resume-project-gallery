@@ -37,7 +37,7 @@ function Projects() {
         </p>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
-            <article key={project.slug} id={project.slug} className="scroll-mt-24 overflow-hidden rounded-md bg-surface shadow-xl">
+            <article key={project.slug} id={project.slug} className="overflow-hidden rounded-md bg-surface shadow-xl">
               <div className="flex h-60 items-center justify-center bg-hero p-6">
                 <img className="h-full w-full object-contain" src={project.image} alt={`${project.title} illustration`} />
               </div>
