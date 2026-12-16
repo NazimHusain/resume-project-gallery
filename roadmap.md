@@ -6,4 +6,4 @@
 - [x] Add working contact forms, resume download, deep links, and responsive interactions.
 - [x] Verify every route and control, compare against reference evidence, and commit.
 - [x] Add the supplied GitHub profile to the shared social links.
-- [ ] Optional: replace the neutral About illustration when the user supplies a profile photo.
+- [x] Replace the neutral About illustration with the supplied profile photo.

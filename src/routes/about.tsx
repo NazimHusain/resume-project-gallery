@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import profilePhoto from "@/assets/nazim-husain-profile.png.asset.json";
 import { PageHero } from "@/components/portfolio/PageHero";
 import { SectionHeading } from "@/components/portfolio/SectionHeading";
-import { assets, education, experiences } from "@/lib/portfolio-data";
+import { education, experiences } from "@/lib/portfolio-data";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -12,9 +13,7 @@ export const Route = createFileRoute("/about")({
       { property: "og:title", content: "About Nazim Husain" },
       { property: "og:description", content: "Full-stack and automation engineering experience, projects, and education." },
       { property: "og:type", content: "profile" },
-      { property: "og:image", content: assets.hero },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: assets.hero },
     ],
   }),
   component: About,
@@ -25,8 +24,8 @@ function About() {
     <>
       <PageHero
         title={<>As a <strong className="text-gold">Full-Stack & Automation Engineer</strong>, my goal is to translate business requirements into reliable, production-grade software and user-centric experiences.</>}
-        image={assets.hero}
-        imageAlt="Software development illustration"
+        image={profilePhoto.url}
+        imageAlt="Nazim Husain"
         titleSize="prose"
       >
         <p className="mt-5 lg:text-xl">
