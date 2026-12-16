@@ -5,4 +5,4 @@
 - [x] Build Home, About, Projects, Skills, and Contact with resume content.
 - [x] Add working contact forms, resume download, deep links, and responsive interactions.
 - [x] Verify every route and control, compare against reference evidence, and commit.
-- [ ] Optional: replace neutral About illustration and profile links when the user supplies them.
+- [ ] Optional: replace the neutral About illustration and generic GitHub link when the user supplies them.

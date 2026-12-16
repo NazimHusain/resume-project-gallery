@@ -7,7 +7,7 @@ export const profile = {
   phoneDisplay: "+91 90128 26369",
   phoneHref: "tel:+919012826369",
   location: "Manesar, India",
-  linkedin: "https://www.linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/nazimhusain786/",
   github: "https://github.com/",
   resume: "/nazim-husain-resume.pdf",
 };
