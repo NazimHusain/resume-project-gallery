@@ -9,3 +9,4 @@
 - [x] Replace the neutral About illustration with the supplied profile photo.
 - [x] Add and verify the Netlify deployment configuration for direct page links.
 - [x] Make the Netlify build serve ready-made pages, styles and the profile photo as static files.
+- [x] Add TensorFlow to the Data & Machine Learning skills.

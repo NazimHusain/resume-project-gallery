@@ -211,6 +211,7 @@ export const skillCategories: SkillCategory[] = [
       { name: "Supervised Learning", description: "Applying regression and classification techniques." },
       { name: "Unsupervised Learning", description: "Exploring patterns and grouping data with clustering." },
       { name: "Scikit-learn", description: "Building and evaluating machine learning models." },
+      { name: "TensorFlow", description: "Building and training deep learning models and neural networks." },
       { name: "Random Forest & Boosting", description: "Using Random Forest, XGBoost, and LightGBM models." },
     ],
   },

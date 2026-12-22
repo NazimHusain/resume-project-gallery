@@ -8,7 +8,7 @@ export const Route = createFileRoute("/skills")({
   head: () => ({
     meta: [
       { title: "Technical Skills | Nazim Husain" },
-      { name: "description", content: "Nazim Husain's skills in Python, Django, React, AWS, Docker, automation, databases, data analysis, and machine learning." },
+      { name: "description", content: "Nazim Husain's skills in Python, Django, React, AWS, Docker, automation, databases, data analysis, and machine learning with TensorFlow and scikit-learn." },
       { property: "og:title", content: "Nazim Husain's Technical Skills" },
       { property: "og:description", content: "Full-stack, backend, cloud, network automation, data, and machine learning expertise." },
       { property: "og:type", content: "website" },
