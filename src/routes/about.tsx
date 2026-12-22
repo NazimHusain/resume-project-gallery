@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import profilePhoto from "@/assets/nazim-husain-profile.png.asset.json";
+import profilePhoto from "@/assets/nazim-husain-profile.webp";
 import { PageHero } from "@/components/portfolio/PageHero";
 import { SectionHeading } from "@/components/portfolio/SectionHeading";
 import { education, experiences } from "@/lib/portfolio-data";
@@ -24,7 +24,7 @@ function About() {
     <>
       <PageHero
         title={<>As a <strong className="text-gold">Full-Stack & Automation Engineer</strong>, my goal is to translate business requirements into reliable, production-grade software and user-centric experiences.</>}
-        image={profilePhoto.url}
+        image={profilePhoto}
         imageAlt="Nazim Husain"
         titleSize="prose"
       >

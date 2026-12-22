@@ -32,3 +32,7 @@ use the editor.
 ## Portfolio architecture
 
 - Keep the shared navigation, footer, design tokens, and portfolio content in reusable modules because all five routes follow the same reference layout.
+
+## Hosting
+
+- The site is also deployed to Netlify as plain static files (`netlify.toml` publishes the prerendered `.output/public`), so every page must be listed under `pages` in `vite.config.ts` and images must be real files in the repo or absolute URLs, never Lovable asset pointers, which only resolve on Lovable hosting.

@@ -1,7 +1,9 @@
+# Every page is written as a ready-made HTML file during the build,
+# so Netlify serves the site as plain static files (pages, styles and scripts together).
 [build]
   command = "npm run build"
-  publish = "dist"
+  publish = ".output/public"
 
 [build.environment]
   NODE_VERSION = "22"
-  NITRO_PRESET = "netlify"
+  NITRO_PRESET = "cloudflare-module"
