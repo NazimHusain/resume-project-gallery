@@ -40,7 +40,7 @@ function About() {
         </p>
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
           {experiences.map((experience) => (
-            <article key={experience.company}>
+            <article key={experience.company} className="career-card">
               <span className="font-rubik text-5xl font-bold text-number">{experience.number}</span>
               <h3 className="mt-1 font-rubik text-2xl font-bold">{experience.company}</h3>
               <p className="mt-3 text-xl"><strong>Job Title: </strong><span className="font-medium text-job">{experience.role}</span></p>

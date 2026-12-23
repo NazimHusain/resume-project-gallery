@@ -35,7 +35,7 @@ function Skills() {
             <SectionHeading id={category.id}>{category.title}</SectionHeading>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {category.skills.map((skill) => (
-                <article key={skill.name} className="rounded-md bg-skill-card p-4 shadow-sm">
+                <article key={skill.name} className="skill-tile rounded-xl bg-card p-6">
                   <h3 className="font-rubik text-xl font-semibold">{skill.name}</h3>
                   <p className="mt-2 font-montserrat text-sm leading-relaxed">{skill.description}</p>
                 </article>

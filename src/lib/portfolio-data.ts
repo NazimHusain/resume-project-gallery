@@ -31,6 +31,7 @@ export const navItems: { label: string; to: PortfolioPath }[] = [
 export const projects = [
   {
     slug: "netsight",
+    technologies: ["Django", "React", "Netmiko", "Redis", "Huey"],
     title: "NetSight Portal",
     subtitle: "Network Automation Platform",
     image: assets.projects,
@@ -42,6 +43,7 @@ export const projects = [
   },
   {
     slug: "mis",
+    technologies: ["Django REST Framework", "REST APIs", "Dashboards"],
     title: "MIS Portal",
     subtitle: "Management Information System",
     image: assets.skills,
@@ -53,6 +55,7 @@ export const projects = [
   },
   {
     slug: "sole-strategies",
+    technologies: ["Django", "AWS", "NGP VAN", "PDI"],
     title: "Sole Strategies",
     subtitle: "Political Campaign Management Platform",
     image: assets.hero,
@@ -64,6 +67,7 @@ export const projects = [
   },
   {
     slug: "metro-ride",
+    technologies: ["Django Oscar", "REST APIs", "Stripe"],
     title: "Metro Ride",
     subtitle: "E-Commerce Platform",
     image: assets.web,

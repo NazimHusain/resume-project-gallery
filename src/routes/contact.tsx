@@ -30,7 +30,7 @@ function Contact() {
 
   return (
     <>
-      <PageHero title="Reach Out and Let's Build Together!" image={assets.contact} imageAlt="Contact conversation illustration" titleSize="small">
+      <PageHero title="Let's build something that matters." image={assets.contact} imageAlt="Contact conversation illustration" titleSize="large">
         <p className="mt-4 lg:text-xl">
           If you're looking for a dedicated full-stack and automation engineer to bring your software projects to life, I would love to connect and discuss how we can create something remarkable.
         </p>
@@ -66,9 +66,9 @@ function Contact() {
 
           <div className="my-12 grid grid-cols-1 gap-8 md:grid-cols-2">
             <div>
-              <h2 className="font-montserrat text-xl font-semibold lg:text-2xl">Get in Touch: Your Web Solution Awaits!</h2>
+              <h2 className="font-rubik text-2xl font-semibold lg:text-3xl">Start a conversation.</h2>
               <p className="mt-4 font-montserrat text-lg tracking-wider lg:text-xl">
-                I'm thrilled to connect with you! Whether you have a project in mind, a business opportunity, or just want to say hello, this is the place to get in touch. Drop me a message using the form, and I'll get back to you as soon as possible.
+                Hiring for a full-stack, Python/Django or automation role? Share the opportunity, your team's goals and the challenges you're working on. You can also contact me about a software project.
               </p>
               <p className="mt-4 font-montserrat text-lg tracking-wider lg:text-xl">
                 Reliable engineering and practical automation are at the heart of my work. If you're looking to level up your web experiences or operational workflows, let's create something amazing together.

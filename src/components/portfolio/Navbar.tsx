@@ -49,7 +49,7 @@ export function Navbar() {
           <div className="hidden lg:block">
             <div className="flex items-baseline space-x-2 uppercase md:space-x-4 lg:space-x-10 xl:space-x-14">
               {navItems.map((item) => (
-                <Link key={item.to} to={item.to} className="nav-link font-montserrat text-sm xl:text-base">
+                <Link key={item.to} to={item.to} className="nav-link font-montserrat text-sm xl:text-base" aria-current={pathname === item.to ? "page" : undefined}>
                   {item.label}
                 </Link>
               ))}
@@ -57,7 +57,7 @@ export function Navbar() {
           </div>
           <div className="relative hidden xl:block">
             <Link to="/contact" className="mui-button">
-              Contact Us
+              Let's Talk
             </Link>
           </div>
           <div className="-mr-2 flex lg:hidden">

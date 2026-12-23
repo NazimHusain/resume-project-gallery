@@ -17,16 +17,17 @@ const titleSizes = {
 
 export function PageHero({ title, children, image, imageAlt, titleSize = "medium" }: PageHeroProps) {
   return (
-    <section className="bg-hero pb-12 pt-28 text-on-dark sm:pb-14 sm:pt-32">
+    <section className="portfolio-hero bg-hero pb-12 pt-28 text-on-dark sm:pb-16 sm:pt-36">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 md:grid-cols-2 lg:gap-2">
         <div>
-          <h1 className={titleSizes[titleSize]}>
+          <p className="eyebrow mb-5 text-gold">Nazim Husain · Full-stack & automation</p>
+          <h1 className={`${titleSizes[titleSize]} tracking-tight`}>
             {title}
           </h1>
-          <div className="font-montserrat text-lg tracking-wider">{children}</div>
+          <div className="hero-copy font-montserrat text-base leading-relaxed">{children}</div>
         </div>
         <div className="flex items-center justify-center">
-          <img className="max-h-80 w-3/4 max-w-md object-contain" src={image} alt={imageAlt} />
+          <img className="hero-image max-h-80 w-3/4 max-w-md object-contain" src={image} alt={imageAlt} width={480} height={480} fetchPriority="high" />
         </div>
       </div>
     </section>

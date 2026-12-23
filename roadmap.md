@@ -10,3 +10,6 @@
 - [x] Add and verify the Netlify deployment configuration for direct page links.
 - [x] Make the Netlify build serve ready-made pages, styles and the profile photo as static files.
 - [x] Add TensorFlow to the Data & Machine Learning skills.
+- [x] Refresh the introduction, resume access and achievement highlights for recruiters.
+- [x] Polish shared styling, project cards, career details and skills across all five pages.
+- [x] Check desktop and mobile presentation, downloads and navigation, then commit to Git.

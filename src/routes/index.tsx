@@ -2,11 +2,12 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import type { IconType } from "react-icons";
 import { FaAws, FaDocker, FaJs, FaPython, FaReact } from "react-icons/fa6";
 import { SiDjango, SiPostgresql, SiRedis } from "react-icons/si";
+import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
 
+import profilePhoto from "@/assets/nazim-husain-profile.webp";
 import { ContactForm } from "@/components/portfolio/ContactForm";
-import { PageHero } from "@/components/portfolio/PageHero";
 import { ProjectPreview } from "@/components/portfolio/ProjectPreview";
-import { assets, projects } from "@/lib/portfolio-data";
+import { assets, profile, projects } from "@/lib/portfolio-data";
 
 const homeSkills: { name: string; icon: IconType; color: string }[] = [
   { name: "Python", icon: FaPython, color: "text-tech-blue" },
@@ -38,22 +39,30 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
-      <PageHero title="Welcome to My Portfolio!" image={assets.hero} imageAlt="Full-stack development illustration" titleSize="large">
-        <p className="my-6 lg:my-10 lg:text-xl">
-          Hello there! I'm Nazim Husain, a passionate <strong className="uppercase">Full-Stack & Automation Engineer</strong> focused on scalable, reliable web applications.
-        </p>
-        <p className="my-6 lg:my-10 lg:text-xl">
-          With almost five years of experience across Django, Django REST Framework, and React, I build network automation platforms, REST APIs, and data-driven dashboards. Explore my work or contact me to discuss your next project.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-6">
-          <Link to="/contact" className="rounded-md bg-purple px-4 py-2 font-rubik text-lg transition-colors hover:bg-purple-dark lg:text-xl">
-            contact me
-          </Link>
-          <Link to="/about" className="rounded-md bg-purple px-4 py-2 font-rubik text-lg transition-colors hover:bg-purple-dark lg:text-xl">
-            Learn More ↓
-          </Link>
+      <section className="portfolio-hero bg-hero px-6 pb-16 pt-32 text-on-dark lg:pt-40">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-[1.3fr_1fr]">
+          <div>
+            <p className="eyebrow mb-6 text-gold">Python · Django · React · Automation</p>
+            <p className="mb-3 text-xl text-on-dark/75">Hello, I'm Nazim Husain.</p>
+            <h1 className="max-w-3xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">Engineering software.<br /><span className="text-gold">Delivering impact.</span></h1>
+            <p className="hero-copy mt-6 max-w-xl font-montserrat text-lg leading-relaxed">Full-Stack & Automation Engineer building reliable web applications, network automation platforms and data-driven dashboards.</p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a href={profile.resume} download="Nazim-Husain-Resume.pdf" className="recruiter-button"><ArrowDownToLine size={18} aria-hidden="true" /> Download Resume</a>
+              <Link to="/projects" className="recruiter-button recruiter-button-outline">Explore My Work <ArrowUpRight size={18} aria-hidden="true" /></Link>
+            </div>
+            <div className="mt-7 flex flex-wrap gap-5 text-sm text-on-dark/75"><span>Currently at Bharti Airtel</span><span>Manesar, India</span><Link to="/contact" className="text-gold underline underline-offset-4">Let's connect</Link></div>
+          </div>
+          <div className="portrait-panel mx-auto w-full max-w-sm">
+            <img src={profilePhoto} alt="Nazim Husain" width={1200} height={1191} fetchPriority="high" className="aspect-square w-full object-contain" />
+            <div className="portrait-caption"><p className="font-semibold">Full-Stack & Automation Engineer</p><p className="mt-1 text-sm text-on-dark/70">From business requirements to production.</p></div>
+          </div>
         </div>
-      </PageHero>
+        <div className="impact-strip mx-auto mt-14 grid max-w-7xl grid-cols-1 gap-6 sm:grid-cols-3">
+          <div><strong>≈20%</strong><p>Less manual configuration effort</p></div>
+          <div><strong>20–35%</strong><p>Reduced database load through optimization</p></div>
+          <div><strong>4 platforms</strong><p>Across telecom, reporting & commerce</p></div>
+        </div>
+      </section>
 
       <section className="bg-surface py-6">
         <div className="mx-auto my-12 max-w-7xl">
@@ -72,7 +81,7 @@ function Index() {
           </div>
           <div className="my-4 grid grid-cols-2 gap-2 px-6 text-center lg:grid-cols-4">
             {homeSkills.map(({ name, icon: Icon, color }) => (
-              <div key={name} className="interactive-card cursor-pointer p-4">
+              <div key={name} className="interactive-card p-5">
                 <div className="flex justify-center">
                   <Icon aria-hidden="true" className={`text-6xl lg:text-8xl ${color}`} />
                 </div>
@@ -83,20 +92,23 @@ function Index() {
         </div>
       </section>
 
-      <section className="bg-purple px-8 py-8">
-        <h2 className="mb-12 py-4 font-rubik text-3xl font-bold text-gold lg:text-5xl">My Latest Works</h2>
-        <div className="grid grid-cols-1 items-center gap-8 pb-8 md:grid-cols-2 lg:grid-cols-4">
+      <section className="bg-hero px-6 py-16 text-on-dark">
+        <div className="mx-auto max-w-7xl">
+        <p className="eyebrow text-gold">Selected professional work</p>
+        <h2 className="mb-10 mt-3 font-rubik text-3xl font-semibold lg:text-5xl">Built for real-world challenges.</h2>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {projects.map((project) => <ProjectPreview key={project.slug} project={project} />)}
+        </div>
         </div>
       </section>
 
       <section className="mx-auto my-8 max-w-7xl">
         <h2 className="my-8 px-4 py-2 text-center font-rubik text-xl font-medium lg:text-3xl">
-          Maximize Your Business's Capabilities through My Dynamic Web Solutions. Embrace Transformational Web Solutions to Skyrocket Your Business's Success!
+          Looking for an engineer who connects reliable software with business impact? Let's talk.
         </h2>
         <div className="grid grid-cols-1 gap-6 px-6 py-2 md:grid-cols-2">
           <div className="flex items-center justify-center">
-            <img alt="Web solutions illustration" className="w-3/4" src={assets.web} />
+            <img alt="Web solutions illustration" className="aspect-square w-3/4 object-contain" src={assets.web} width={400} height={400} loading="lazy" />
           </div>
           <div>
             <h2 className="mb-4 bg-surface text-center font-rubik text-xl font-medium lg:text-3xl">Contact Me</h2>
